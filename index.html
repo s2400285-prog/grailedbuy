@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en-PH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f3" />
+    <meta
+      name="description"
+      content="GRAILEDBUY — Everyday pieces. Elevated. Discover curated bags, shirts and accessories in Bacolod City."
+    />
+    <title>GRAILEDBUY — Everyday pieces. Elevated.</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="catalog.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m16 16 5 5" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="3.5" />
+        <path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2" />
+      </symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24">
+        <path d="M4 8h16l1 13H3L4 8Z M8 9V6a4 4 0 0 1 8 0v3" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="i-up-right" viewBox="0 0 24 24">
+        <path d="M6 18 18 6M7 6h11v11" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.5" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+    </svg>
+    <div class="announcement">
+      INDEPENDENT STYLE <span>·</span> BACOLOD CITY, PHILIPPINES
+    </div>
+    <header class="site-header">
+      <div class="nav-shell">
+        <button
+          class="icon-button menu-button"
+          type="button"
+          data-open="menu"
+          aria-label="Open navigation"
+          aria-controls="menu"
+          aria-haspopup="dialog"
+        >
+          <svg class="icon"><use href="#i-menu" /></svg
+          ><span class="desktop-only">MENU</span>
+        </button>
+        <a href="#home" class="wordmark" aria-label="Grailedbuy home"
+          ><img
+            class="brand-logo"
+            src="assets/images/logo.webp"
+            alt="Grailedbuy"
+            width="220"
+            height="55"
+        /></a>
+        <div class="nav-actions">
+          <button
+            class="icon-button"
+            type="button"
+            data-open="search"
+            aria-label="Search products"
+            aria-controls="search"
+            aria-haspopup="dialog"
+          >
+            <svg class="icon"><use href="#i-search" /></svg>
+          </button>
+          <button
+            class="icon-button"
+            type="button"
+            data-open="account"
+            aria-label="Account"
+            aria-controls="account"
+            aria-haspopup="dialog"
+          >
+            <svg class="icon"><use href="#i-user" /></svg>
+          </button>
+          <button
+            class="icon-button bag-button"
+            type="button"
+            data-open="cart"
+            aria-label="Shopping bag, 0 items"
+            aria-controls="cart"
+            aria-haspopup="dialog"
+          >
+            <svg class="icon"><use href="#i-bag" /></svg
+            ><span id="cart-count" aria-hidden="true">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="tiny-line"></span> THE GRAILEDBUY EDIT
+          </p>
+          <h1 id="hero-title">DISCOVER<br />YOUR STYLE<span>.</span></h1>
+          <p class="hero-subtitle">
+            Curated pieces. Timeless style. Everyday essentials.
+          </p>
+          <a class="button button-dark" href="#collections" data-filter="all"
+            >EXPLORE COLLECTION <svg class="icon"><use href="#i-arrow" /></svg
+          ></a>
+          <p class="hero-note">EVERYDAY PIECES. ELEVATED.</p>
+        </div>
+        <div class="hero-art">
+          <!-- Replace the hero file with your own fashion photo, then update src. -->
+          <img
+            src="assets/images/category-bags.webp"
+            alt="Editorial arrangement of handbags in neutral tones"
+            fetchpriority="high"
+            width="1080"
+            height="880"
+          />
+          <div class="hero-caption">
+            <span>THE BAG EDIT</span><span>STYLE INSPIRATION</span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section category-section"
+        id="categories"
+        aria-labelledby="category-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / THE ESSENTIALS</p>
+            <h2 id="category-title">SHOP BY CATEGORY.</h2>
+          </div>
+          <p class="section-aside">
+            Considered essentials for<br />wherever life takes you.
+          </p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="#bags" data-filter="bags"
+            ><div class="category-image">
+              <img
+                src="assets/images/category-bags.webp"
+                alt="An arrangement of handbags"
+                width="720"
+                height="650"
+                loading="lazy"
+              /><span class="category-index">01</span>
+            </div>
+            <div class="category-label">
+              <h3>BAGS</h3>
+              <svg class="icon"><use href="#i-up-right" /></svg>
+            </div>
+            <p>Carry what matters.</p></a
+          >
+          <a class="category-card" href="#shirts" data-filter="shirts"
+            ><div class="category-image">
+              <img
+                src="assets/images/category-shirts.webp"
+                alt="White T-shirt on a wooden hanger"
+                width="720"
+                height="650"
+                loading="lazy"
+              /><span class="category-index">02</span>
+            </div>
+            <div class="category-label">
+              <h3>SHIRTS</h3>
+              <svg class="icon"><use href="#i-up-right" /></svg>
+            </div>
+            <p>Made for the everyday.</p></a
+          >
+          <a class="category-card" href="#accessories" data-filter="accessories"
+            ><div class="category-image">
+              <img
+                src="assets/images/category-accessories.webp"
+                alt="An arrangement of lifestyle accessories"
+                width="720"
+                height="650"
+                loading="lazy"
+              /><span class="category-index">03</span>
+            </div>
+            <div class="category-label">
+              <h3>ACCESSORIES</h3>
+              <svg class="icon"><use href="#i-up-right" /></svg>
+            </div>
+            <p>It's all in the details.</p></a
+          >
+        </div>
+      </section>
+      <section
+        class="catalog section"
+        id="collections"
+        aria-labelledby="catalog-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / THE COLLECTION</p>
+            <h2 id="catalog-title">THE GRAILEDBUY EDIT.</h2>
+          </div>
+          <p class="section-aside" id="catalog-note">
+            Curated pieces · Confirm availability and order details on
+            Instagram.
+          </p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter by category">
+          <button
+            class="filter active"
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            All products
+          </button>
+          <button
+            class="filter"
+            type="button"
+            data-filter="new"
+            aria-pressed="false"
+          >
+            New arrivals
+          </button>
+          <button
+            class="filter"
+            type="button"
+            data-filter="bags"
+            aria-pressed="false"
+          >
+            Bags
+          </button>
+          <button
+            class="filter"
+            type="button"
+            data-filter="shirts"
+            aria-pressed="false"
+          >
+            Shirts
+          </button>
+          <button
+            class="filter"
+            type="button"
+            data-filter="accessories"
+            aria-pressed="false"
+          >
+            Accessories
+          </button>
+          <button
+            class="filter"
+            type="button"
+            data-filter="upcoming"
+            aria-pressed="false"
+          >
+            Upcoming
+          </button>
+          <span
+            class="filter-count"
+            id="filter-count"
+            aria-live="polite"
+          ></span>
+        </div>
+        <div id="catalog-content" aria-live="polite">
+          <div class="loading-state">
+            <span class="spinner"></span> Loading collection…
+          </div>
+        </div>
+        <noscript
+          ><p>
+            Enable JavaScript to view the collection and use the shopping bag.
+          </p></noscript
+        >
+      </section>
+      <section class="location" id="location" aria-labelledby="location-title">
+        <div class="location-copy">
+          <p class="eyebrow">
+            <svg class="icon"><use href="#i-pin" /></svg> 03 / OUR ROOTS
+          </p>
+          <h2 id="location-title">
+            FIND US IN<br />BACOLOD CITY<span>.</span>
+          </h2>
+          <p>Visayas, Negros Occidental, Bacolod City, Philippines.</p>
+          <p class="location-note">
+            Based in Bacolod City. A physical store address has not been
+            announced.
+          </p>
+          <a
+            class="button button-dark"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Bacolod+City%2C+Negros+Occidental%2C+Philippines"
+            target="_blank"
+            rel="noopener noreferrer"
+            >VIEW LOCATION ON GOOGLE MAPS
+            <svg class="icon"><use href="#i-up-right" /></svg
+          ></a>
+        </div>
+        <div class="location-art" aria-hidden="true">
+          <div class="location-circle">
+            <svg class="icon"><use href="#i-pin" /></svg>
+          </div>
+          <span>BACOLOD / PH</span><small>ROOTED IN THE PHILIPPINES.</small>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="about">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="#home"
+            ><img
+              class="brand-logo"
+              src="assets/images/logo.webp"
+              alt="Grailedbuy"
+              width="220"
+              height="55"
+          /></a>
+          <p class="footer-tagline">Everyday pieces. Elevated.</p>
+          <p>
+            About Grailedbuy — a curated streetwear and lifestyle concept
+            focused on understated design and everyday essentials.
+          </p>
+        </div>
+        <div>
+          <h2>SHOP</h2>
+          <a href="#collections" data-filter="new">New Arrivals</a
+          ><a href="#bags" data-filter="bags">Bags</a
+          ><a href="#shirts" data-filter="shirts">Shirts</a
+          ><a href="#accessories" data-filter="accessories">Accessories</a
+          ><a href="#upcoming" data-filter="upcoming">Upcoming Collection</a>
+        </div>
+        <div id="contact">
+          <h2>CONTACT & SOCIAL</h2>
+          <p>For orders and inquiries, message us on Instagram.</p>
+          <a
+            data-instagram
+            href="https://www.instagram.com/grailedbuy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >@grailedbuy <svg class="icon"><use href="#i-up-right" /></svg
+          ></a>
+        </div>
+        <div>
+          <h2>LOCATION</h2>
+          <p>Bacolod City<br />Negros Occidental, Visayas<br />Philippines</p>
+          <a href="#location"
+            >View location <svg class="icon"><use href="#i-up-right" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright © 2026 GRAILEDBUY. All Rights Reserved.</span
+        ><span>PHILIPPINES / PHP ₱</span>
+      </div>
+    </footer>
+    <dialog id="menu" class="drawer drawer-left" aria-labelledby="menu-title">
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <a id="menu-title" class="wordmark" href="#home"
+            ><img
+              class="brand-logo"
+              src="assets/images/logo.webp"
+              alt="Grailedbuy"
+              width="220"
+              height="55" /></a
+          ><button
+            type="button"
+            class="icon-button"
+            data-close
+            aria-label="Close menu"
+          >
+            <svg class="icon"><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <p class="eyebrow drawer-kicker">EXPLORE GRAILEDBUY</p>
+        <nav class="side-nav" aria-label="Main navigation">
+          <a href="#home">Home <span>01</span></a
+          ><a href="#new-arrivals" data-filter="new"
+            >New Arrivals <span>02</span></a
+          ><a href="#bags" data-filter="bags">Bags <span>03</span></a
+          ><a href="#shirts" data-filter="shirts">Shirts <span>04</span></a
+          ><a href="#accessories" data-filter="accessories"
+            >Accessories <span>05</span></a
+          ><a href="#collections" data-filter="all"
+            >All Products <span>06</span></a
+          ><a href="#upcoming" data-filter="upcoming"
+            >Upcoming Collection <span>07</span></a
+          ><a href="#about">About Us <span>08</span></a
+          ><a href="#contact">Contact Us <span>09</span></a>
+        </nav>
+        <p class="drawer-foot">EVERYDAY PIECES. ELEVATED.</p>
+      </div>
+    </dialog>
+    <dialog
+      id="search"
+      class="drawer drawer-right"
+      aria-labelledby="search-title"
+    >
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <h2 id="search-title">SEARCH.</h2>
+          <button
+            class="icon-button"
+            type="button"
+            data-close
+            aria-label="Close search"
+          >
+            <svg class="icon"><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <label class="search-field"
+          ><svg class="icon"><use href="#i-search" /></svg
+          ><input
+            id="search-input"
+            type="search"
+            placeholder="Search bags, shirts, accessories…"
+            aria-label="Search products"
+            autocomplete="off"
+        /></label>
+        <p id="search-summary" class="muted" aria-live="polite"></p>
+        <div id="search-results" class="search-results"></div>
+      </div>
+    </dialog>
+    <dialog
+      id="account"
+      class="drawer drawer-right"
+      aria-labelledby="account-title"
+    >
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <h2 id="account-title">ACCOUNT.</h2>
+          <button
+            class="icon-button"
+            type="button"
+            data-close
+            aria-label="Close account"
+          >
+            <svg class="icon"><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <div class="empty-state">
+          <svg class="icon large-icon"><use href="#i-user" /></svg>
+          <h3>Welcome to Grailedbuy.</h3>
+          <p>
+            Customer accounts are not enabled in this storefront preview. You
+            can still explore the collection and save items in your shopping bag
+            on this device.
+          </p>
+          <button class="button button-dark" type="button" data-switch="cart">
+            VIEW SHOPPING BAG
+            <svg class="icon"><use href="#i-arrow" /></svg></button
+          ><a
+            class="text-link"
+            data-instagram
+            href="https://www.instagram.com/grailedbuy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Message us on Instagram</a
+          >
+        </div>
+      </div>
+    </dialog>
+    <dialog id="cart" class="drawer drawer-right" aria-labelledby="cart-title">
+      <div class="dialog-inner cart-inner">
+        <div class="dialog-header">
+          <h2 id="cart-title">SHOPPING BAG.</h2>
+          <button
+            type="button"
+            class="icon-button"
+            data-close
+            aria-label="Close shopping bag"
+          >
+            <svg class="icon"><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div id="cart-footer" class="cart-footer" hidden>
+          <div class="subtotal">
+            <span>Subtotal</span><strong id="cart-total">₱0.00</strong>
+          </div>
+          <p class="muted">
+            Complete your order by sending @grailedbuy a private message on
+            Instagram. Delivery and payment details will be confirmed in chat.
+          </p>
+          <a
+            class="button button-dark"
+            id="checkout-link"
+            data-instagram
+            href="https://www.instagram.com/grailedbuy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >CHECKOUT ON INSTAGRAM
+            <svg class="icon"><use href="#i-up-right" /></svg></a
+          ><button class="button button-outline" id="copy-order" type="button">
+            COPY ORDER SUMMARY
+          </button>
+          <p id="copy-status" class="muted" role="status"></p>
+          <details id="order-details">
+            <summary>View order message</summary>
+            <textarea
+              id="order-summary"
+              readonly
+              rows="4"
+              aria-label="Order message to copy"
+            ></textarea>
+          </details>
+          <button class="text-link" type="button" data-close>
+            Continue shopping
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="product" class="product-dialog" aria-labelledby="product-title">
+      <div class="product-dialog-inner">
+        <button
+          type="button"
+          class="icon-button product-close"
+          data-close
+          aria-label="Close product details"
+        >
+          <svg class="icon"><use href="#i-close" /></svg>
+        </button>
+        <div id="product-content"></div>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
